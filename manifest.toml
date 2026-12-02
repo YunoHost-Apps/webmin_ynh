@@ -7,7 +7,7 @@ name = "Webmin"
 description.en = "Web-based interface for system administration"
 description.fr = "Interface Web d'administration système"
 
-version = "2.670~ynh1"
+version = "2.680~ynh1"
 
 maintainers = []
 
@@ -42,8 +42,8 @@ ram.runtime = "50M"
 
 [resources]
     [resources.sources.main]
-    url = "https://github.com/webmin/webmin/releases/download/2.670/webmin_2.670_all.deb"
-    sha256 = "9fdacf6b219a186ec5d7dbbbe0f46e9802cbd7050d91605bd0dfc48e150e47dc"
+    url = "https://github.com/webmin/webmin/releases/download/2.680/webmin_2.680_all.deb"
+    sha256 = "70ef66513dc8fb073f6971f0cb7c26219487aacf5d5ac0da074b047f8f021a17"
     rename = "webmin.deb"
     autoupdate.strategy = "latest_github_release"
     autoupdate.asset = "^webmin_.*_all.deb$"
